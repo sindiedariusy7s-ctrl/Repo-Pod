@@ -236,4 +236,4 @@ int main() {
     printf("Verifica fisierul log.txt\n");
 
     return 0;
-} 
+}
