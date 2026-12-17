@@ -1,0 +1,3 @@
+/Users/sindiedarius_/Documents/Lab_8-C/cmake-build-debug/CMakeFiles/Lab_8_C.dir
+/Users/sindiedarius_/Documents/Lab_8-C/cmake-build-debug/CMakeFiles/edit_cache.dir
+/Users/sindiedarius_/Documents/Lab_8-C/cmake-build-debug/CMakeFiles/rebuild_cache.dir
